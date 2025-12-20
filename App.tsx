@@ -1,20 +1,15 @@
 import { StatusBar } from "expo-status-bar";
 import { StyleSheet, Text, View } from "react-native";
+import Chapter01 from "./chapters/chapter-01-core-components";
 
 export default function App() {
-  return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your apps!</Text>
-      <StatusBar style="auto" />
-    </View>
-  );
-}
+  const ACTIVE_CHAPTER = "CHAPTER_01";
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: "#fff",
-    alignItems: "center",
-    justifyContent: "center",
-  },
-});
+  switch (ACTIVE_CHAPTER) {
+    case "CHAPTER_01":
+      return <Chapter01 />;
+
+    default:
+      return null;
+  }
+}
