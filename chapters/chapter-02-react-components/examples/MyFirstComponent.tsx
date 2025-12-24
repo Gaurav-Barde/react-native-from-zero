@@ -1,0 +1,30 @@
+import { View, Text, StyleSheet, Image, TextInput } from "react-native";
+import React from "react";
+
+const Cat = () => {
+  return (
+    <View style={styles.container}>
+      <Text>Hello I am your cat!</Text>
+    </View>
+  );
+};
+
+const styles = StyleSheet.create({
+  container: {
+    marginTop: 30,
+  },
+  text: {
+    fontSize: 16,
+  },
+  image: {
+    width: 200,
+    height: 200,
+  },
+  textInput: {
+    borderWidth: 1,
+    borderColor: "black",
+    padding: 10,
+  },
+});
+
+export default Cat;
